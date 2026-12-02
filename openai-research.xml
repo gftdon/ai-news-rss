@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:51:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:52:47 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI and AWS expand partnership at re:Invent</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+    </item>
     <item>
       <title>People must remain in control of the future</title>
       <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
@@ -126,13 +133,6 @@
       <guid isPermaLink="true">https://openai.com/index/strengthening-nato-allied-cyber-defences-ai</guid>
     </item>
     <item>
-      <title>Introducing OpenAI for Chile</title>
-      <link>https://openai.com/index/introducing-openai-for-chile</link>
-      <description>OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-openai-for-chile</guid>
-    </item>
-    <item>
       <title>Astra for Law leads in legal intelligence</title>
       <link>https://openai.com/index/astra-law-6-2</link>
       <description>Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.</description>
@@ -140,11 +140,11 @@
       <guid isPermaLink="true">https://openai.com/index/astra-law-6-2</guid>
     </item>
     <item>
-      <title>Broadening access to AI for scientists</title>
-      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers</link>
-      <description>We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.</description>
-      <pubDate>Mon, 16 Nov 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/expanding-chatgpt-for-academic-researchers</guid>
+      <title>Introducing OpenAI for Chile</title>
+      <link>https://openai.com/index/introducing-openai-for-chile</link>
+      <description>OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/introducing-openai-for-chile</guid>
     </item>
   </channel>
 </rss>
