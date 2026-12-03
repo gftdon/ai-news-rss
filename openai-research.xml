@@ -5,7 +5,28 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:52:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:17:41 GMT</lastBuildDate>
+    <item>
+      <title>The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+    </item>
+    <item>
+      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</description>
+      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+    </item>
+    <item>
+      <title>Bringing dots to more people in ChatGPT</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+    </item>
     <item>
       <title>OpenAI and AWS expand partnership at re:Invent</title>
       <link>https://openai.com/index/openai-aws-reinvent-2026</link>
@@ -124,27 +145,6 @@
       <description>Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.</description>
       <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-for-sales</guid>
-    </item>
-    <item>
-      <title>Strengthening NATO and allied cyber defenses with AI</title>
-      <link>https://openai.com/index/strengthening-nato-allied-cyber-defences-ai</link>
-      <description>How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/strengthening-nato-allied-cyber-defences-ai</guid>
-    </item>
-    <item>
-      <title>Astra for Law leads in legal intelligence</title>
-      <link>https://openai.com/index/astra-law-6-2</link>
-      <description>Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/astra-law-6-2</guid>
-    </item>
-    <item>
-      <title>Introducing OpenAI for Chile</title>
-      <link>https://openai.com/index/introducing-openai-for-chile</link>
-      <description>OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-openai-for-chile</guid>
     </item>
   </channel>
 </rss>
