@@ -5,13 +5,27 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:35:31 GMT</lastBuildDate>
+    <item>
+      <title>How we measure alignment</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+    </item>
     <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
       <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
       <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
+      <description>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
     </item>
     <item>
       <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
@@ -119,13 +133,6 @@
       <guid isPermaLink="true">https://openai.com/index/managing-frontier-ai-risk</guid>
     </item>
     <item>
-      <title>Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT</title>
-      <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
-      <description>Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
-    </item>
-    <item>
       <title>Advancing chip design with OpenAI models</title>
       <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
       <description>OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.</description>
@@ -133,18 +140,11 @@
       <guid isPermaLink="true">https://openai.com/index/advancing-chip-design-with-our-models</guid>
     </item>
     <item>
-      <title>Introducing GPT-6.2 Astra and Sol</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
-      <description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.</description>
-      <pubDate>Tue, 17 Nov 2026 17:45:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-astra-sol</guid>
-    </item>
-    <item>
-      <title>Introducing ChatGPT for Sales</title>
-      <link>https://openai.com/index/introducing-chatgpt-for-sales</link>
-      <description>Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.</description>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-for-sales</guid>
+      <title>Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT</title>
+      <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
+      <description>Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
     </item>
   </channel>
 </rss>

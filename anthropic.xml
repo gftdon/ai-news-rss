@@ -5,7 +5,14 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:35:31 GMT</lastBuildDate>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+      <description>[Security] Joint statement on transition to post-quantum cryptography</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+    </item>
     <item>
       <title>Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
       <link>https://www.anthropic.com/news/ipo-close</link>
@@ -166,13 +173,6 @@
       <description>[Announcements] Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/claude-sonnet-5-5</guid>
-    </item>
-    <item>
-      <title>Introducing Claude Opus 5.5</title>
-      <link>https://www.anthropic.com/claude-opus-5-5</link>
-      <description>[Announcements] Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-5</guid>
     </item>
   </channel>
 </rss>
