@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:57:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:58:41 GMT</lastBuildDate>
+    <item>
+      <title>Expanding AI access for California’s public servants</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+    </item>
     <item>
       <title>How we measure alignment</title>
       <link>https://openai.com/index/how-we-measure-alignment</link>
@@ -131,13 +138,6 @@
       <description>OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.</description>
       <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/managing-frontier-ai-risk</guid>
-    </item>
-    <item>
-      <title>Advancing chip design with OpenAI models</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
-      <description>OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/advancing-chip-design-with-our-models</guid>
     </item>
     <item>
       <title>Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT</title>
