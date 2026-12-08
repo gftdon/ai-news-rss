@@ -5,13 +5,20 @@
     <link>https://www.minimax.io/blog</link>
     <description>Latest posts from MiniMax Blog</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:46:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:41:27 GMT</lastBuildDate>
     <item>
       <title>MiniMax M4: The Intelligence Frontier Under Compute Constraints</title>
       <link>https://www.minimax.io/blog/m4</link>
       <description>MiniMax M4: The Intelligence Frontier Under Compute Constraints</description>
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.minimax.io/blog/m4</guid>
+    </item>
+    <item>
+      <title>MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%</title>
+      <link>https://www.minimax.io/blog/mflashkv-open</link>
+      <description>MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:28 GMT</pubDate>
+      <guid isPermaLink="true">https://www.minimax.io/blog/mflashkv-open</guid>
     </item>
     <item>
       <title>MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?</title>
