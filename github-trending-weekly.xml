@@ -5,104 +5,111 @@
     <link>https://github.com/trending?since=weekly</link>
     <description>Weekly trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:41:27 GMT</lastBuildDate>
-    <item>
-      <title>anthropics/formal-math [Lean] — 1,039 stars this week</title>
-      <link>https://github.com/anthropics/formal-math</link>
-      <description>[Lean] No description (1,039 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/anthropics/formal-math</guid>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 20:57:55 GMT</lastBuildDate>
     <item>
       <title>VoltAgent/awesome-design-md — 6,680 stars this week</title>
       <link>https://github.com/VoltAgent/awesome-design-md</link>
       <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. (6,680 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
     </item>
     <item>
-      <title>thesysdev/openui [TypeScript] — 4,419 stars this week</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>[TypeScript] The Open Standard for Generative UI (4,419 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
-    </item>
-    <item>
-      <title>stablyai/orca [TypeScript] — 15,894 stars this week</title>
-      <link>https://github.com/stablyai/orca</link>
-      <description>[TypeScript] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (15,894 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+      <title>anthropics/formal-math [Lean] — 1,039 stars this week</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <description>[Lean] No description (1,039 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/anthropics/formal-math</guid>
     </item>
     <item>
       <title>p-e-w/heretic [Python] — 2,245 stars this week</title>
       <link>https://github.com/p-e-w/heretic</link>
       <description>[Python] Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more (2,245 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/p-e-w/heretic</guid>
+    </item>
+    <item>
+      <title>jesdga95/basalt [C++] — 1,296 stars this week</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>[C++] Local inference engine optimized for NVIDIA Blackwell (1,296 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
+    </item>
+    <item>
+      <title>stablyai/orca [TypeScript] — 15,894 stars this week</title>
+      <link>https://github.com/stablyai/orca</link>
+      <description>[TypeScript] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (15,894 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+    </item>
+    <item>
+      <title>andrewyng/openworker [Python] — 2,146 stars this week</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <description>[Python] No description (2,146 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+    </item>
+    <item>
+      <title>magnitudedev/magnitude [Rust] — 2,079 stars this week</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (2,079 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
+    </item>
+    <item>
+      <title>bitcoin/bitcoin [C++] — 1,243 stars this week</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <description>[C++] Bitcoin Core integration/staging tree (1,243 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
+    </item>
+    <item>
+      <title>jundot/omlx [Python] — 867 stars this week</title>
+      <link>https://github.com/jundot/omlx</link>
+      <description>[Python] LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar (867 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
+    </item>
+    <item>
+      <title>mvanhorn/last30days-skill [Python] — 3,959 stars this week</title>
+      <link>https://github.com/mvanhorn/last30days-skill</link>
+      <description>[Python] The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. (3,959 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/mvanhorn/last30days-skill</guid>
     </item>
     <item>
       <title>kunkundi/crossdesk [C++] — 2,738 stars this week</title>
       <link>https://github.com/kunkundi/crossdesk</link>
       <description>[C++] A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 (2,738 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/kunkundi/crossdesk</guid>
     </item>
     <item>
       <title>zhouxiaoka/autoclip [Python] — 3,834 stars this week</title>
       <link>https://github.com/zhouxiaoka/autoclip</link>
       <description>[Python] AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 (3,834 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/zhouxiaoka/autoclip</guid>
-    </item>
-    <item>
-      <title>mvanhorn/last30days-skill [Python] — 3,959 stars this week</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>[Python] The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. (3,959 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mvanhorn/last30days-skill</guid>
-    </item>
-    <item>
-      <title>cathrynlavery/diagram-design [HTML] — 4,403 stars this week</title>
-      <link>https://github.com/cathrynlavery/diagram-design</link>
-      <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. (4,403 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/cathrynlavery/diagram-design</guid>
-    </item>
-    <item>
-      <title>jesdga95/basalt [C++] — 1,296 stars this week</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>[C++] Local inference engine optimized for NVIDIA Blackwell (1,296 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
-    </item>
-    <item>
-      <title>elementalsouls/Claude-BugHunter [Python] — 6,959 stars this week</title>
-      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>[Python] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. (6,959 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/elementalsouls/Claude-BugHunter</guid>
     </item>
     <item>
       <title>cursor/plugins [TypeScript] — 1,750 stars this week</title>
       <link>https://github.com/cursor/plugins</link>
       <description>[TypeScript] Cursor plugin specification and official plugins (1,750 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
     </item>
     <item>
-      <title>google-labs-code/stitch-skills [TypeScript] — 2,534 stars this week</title>
-      <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>[TypeScript] A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. (2,534 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/google-labs-code/stitch-skills</guid>
+      <title>cathrynlavery/diagram-design [HTML] — 4,403 stars this week</title>
+      <link>https://github.com/cathrynlavery/diagram-design</link>
+      <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. (4,403 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/cathrynlavery/diagram-design</guid>
     </item>
     <item>
-      <title>obra/superpowers [Shell] — 5,405 stars this week</title>
-      <link>https://github.com/obra/superpowers</link>
-      <description>[Shell] An agentic skills framework &amp; software development methodology that works. (5,405 stars this week)</description>
-      <pubDate>Tue, 08 Dec 2026 08:41:27 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
+      <title>Infisical/infisical [TypeScript] — 1,977 stars this week</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <description>[TypeScript] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. (1,977 stars this week)</description>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
     </item>
   </channel>
 </rss>

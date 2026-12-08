@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:41:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:57:54 GMT</lastBuildDate>
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+    </item>
     <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
       <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
@@ -138,13 +145,6 @@
       <description>See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.</description>
       <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/inside-the-codex-sandbox</guid>
-    </item>
-    <item>
-      <title>Managing frontier AI risk: From training to deployment</title>
-      <link>https://openai.com/index/managing-frontier-ai-risk</link>
-      <description>OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.</description>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/managing-frontier-ai-risk</guid>
     </item>
   </channel>
 </rss>
