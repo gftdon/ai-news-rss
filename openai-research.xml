@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:57:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:38:07 GMT</lastBuildDate>
+    <item>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+    </item>
     <item>
       <title>Millennium expands access to OpenAI models and expertise</title>
       <link>https://openai.com/index/millennium-expands-openai-access</link>
@@ -138,13 +145,6 @@
       <description>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</description>
       <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/research-acceleration-jagged-frontier</guid>
-    </item>
-    <item>
-      <title>Inside the Codex sandbox</title>
-      <link>https://openai.com/index/inside-the-codex-sandbox</link>
-      <description>See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.</description>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/inside-the-codex-sandbox</guid>
     </item>
   </channel>
 </rss>
