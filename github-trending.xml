@@ -5,90 +5,111 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:01:38 GMT</lastBuildDate>
     <item>
-      <title>langbot-app/LangBot [Python] — 832 stars today</title>
-      <link>https://github.com/langbot-app/LangBot</link>
-      <description>[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (832 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude [Rust] — 1,741 stars today</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (1,741 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
-    </item>
-    <item>
-      <title>mksglu/context-mode [JavaScript] — 438 stars today</title>
+      <title>mksglu/context-mode [JavaScript] — 469 stars today</title>
       <link>https://github.com/mksglu/context-mode</link>
-      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (438 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (469 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
     </item>
     <item>
-      <title>forcedotcom/sf-skills [Python] — 6 stars today</title>
-      <link>https://github.com/forcedotcom/sf-skills</link>
-      <description>[Python] Salesforce&apos;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. (6 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/forcedotcom/sf-skills</guid>
+      <title>cloudflare/security-audit-skill [JavaScript] — 453 stars today</title>
+      <link>https://github.com/cloudflare/security-audit-skill</link>
+      <description>[JavaScript] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (453 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/cloudflare/security-audit-skill</guid>
     </item>
     <item>
-      <title>NousResearch/hermes-agent [Python] — 384 stars today</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>[Python] The agent that grows with you (384 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
+      <title>langbot-app/LangBot [Python] — 1,555 stars today</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <description>[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (1,555 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
     </item>
     <item>
-      <title>hindsightai/hindsight [Python] — 2,235 stars today</title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <description>[Python] Hindsight: Agent Memory That Learns (2,235 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
-    </item>
-    <item>
-      <title>XiaomingX/ai-money-maker-handbook [CSS] — 1,184 stars today</title>
-      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
-      <description>[CSS] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. (1,184 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/XiaomingX/ai-money-maker-handbook</guid>
-    </item>
-    <item>
-      <title>zed-industries/gpui [Rust] — 948 stars today</title>
-      <link>https://github.com/zed-industries/gpui</link>
-      <description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (948 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/zed-industries/gpui</guid>
-    </item>
-    <item>
-      <title>koala73/worldmonitor [TypeScript] — 239 stars today</title>
+      <title>koala73/worldmonitor [TypeScript] — 673 stars today</title>
       <link>https://github.com/koala73/worldmonitor</link>
-      <description>[TypeScript] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. (239 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <description>[TypeScript] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. (673 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/koala73/worldmonitor</guid>
     </item>
     <item>
-      <title>MiniMax-AI/minimax-code [TypeScript] — 201 stars today</title>
+      <title>KKKKhazix/khazix-skills [Python] — 175 stars today</title>
+      <link>https://github.com/KKKKhazix/khazix-skills</link>
+      <description>[Python] 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents (175 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/KKKKhazix/khazix-skills</guid>
+    </item>
+    <item>
+      <title>hindsightai/hindsight [Python] — 1,288 stars today</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <description>[Python] Hindsight: Agent Memory That Learns (1,288 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
+    </item>
+    <item>
+      <title>forcedotcom/sf-skills [Python] — 213 stars today</title>
+      <link>https://github.com/forcedotcom/sf-skills</link>
+      <description>[Python] Salesforce&apos;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. (213 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/forcedotcom/sf-skills</guid>
+    </item>
+    <item>
+      <title>MiniMax-AI/minimax-code [TypeScript] — 413 stars today</title>
       <link>https://github.com/MiniMax-AI/minimax-code</link>
-      <description>[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints (201 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <description>[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints (413 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
     </item>
     <item>
-      <title>elastic/elasticsearch [Java] — 238 stars today</title>
-      <link>https://github.com/elastic/elasticsearch</link>
-      <description>[Java] Free and Open Source, Distributed, RESTful Search Engine (238 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/elastic/elasticsearch</guid>
+      <title>MervinPraison/PraisonAI [Python] — 24 stars today</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <description>Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. (24 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/MervinPraison/PraisonAI</guid>
     </item>
     <item>
-      <title>PurpleDoubleD/locally-uncensored [TypeScript] — 1,102 stars today</title>
-      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
-      <description>[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. (1,102 stars today)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/PurpleDoubleD/locally-uncensored</guid>
+      <title>DietrichGebert/ponytail [JavaScript] — 645 stars today</title>
+      <link>https://github.com/DietrichGebert/ponytail</link>
+      <description>[JavaScript] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (645 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/DietrichGebert/ponytail</guid>
+    </item>
+    <item>
+      <title>weave-os/router [Go] — 93 stars today</title>
+      <link>https://github.com/weave-os/router</link>
+      <description>[Go] Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change. (93 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/weave-os/router</guid>
+    </item>
+    <item>
+      <title>PathOfBuildingCommunity/PathOfBuilding-PoE2 [Lua] — 47 stars today</title>
+      <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
+      <description>[Lua] No description (47 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</guid>
+    </item>
+    <item>
+      <title>XiaomingX/ai-money-maker-handbook [CSS] — 1,312 stars today</title>
+      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
+      <description>[CSS] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. (1,312 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/XiaomingX/ai-money-maker-handbook</guid>
+    </item>
+    <item>
+      <title>zed-industries/gpui [Rust] — 1,078 stars today</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (1,078 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/zed-industries/gpui</guid>
+    </item>
+    <item>
+      <title>xtool-org/xtool [Swift] — 531 stars today</title>
+      <link>https://github.com/xtool-org/xtool</link>
+      <description>Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. (531 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:38 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/xtool-org/xtool</guid>
     </item>
   </channel>
 </rss>
