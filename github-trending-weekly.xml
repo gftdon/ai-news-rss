@@ -5,132 +5,139 @@
     <link>https://github.com/trending?since=weekly</link>
     <description>Weekly trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:34:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:58:59 GMT</lastBuildDate>
     <item>
-      <title>thesysdev/openui [TypeScript] — 6,157 stars this week</title>
+      <title>thesysdev/openui [TypeScript] — 5,893 stars this week</title>
       <link>https://github.com/thesysdev/openui</link>
-      <description>[TypeScript] The Open Standard for Generative UI (6,157 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[TypeScript] The Open Standard for Generative UI (5,893 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
     </item>
     <item>
-      <title>VoltAgent/awesome-design-md — 7,360 stars this week</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. (7,360 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude [Rust] — 4,609 stars this week</title>
+      <title>magnitudedev/magnitude [Rust] — 6,347 stars this week</title>
       <link>https://github.com/magnitudedev/magnitude</link>
-      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (4,609 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (6,347 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
     </item>
     <item>
-      <title>jesdga95/basalt [C++] — 2,308 stars this week</title>
+      <title>jesdga95/basalt [C++] — 2,859 stars this week</title>
       <link>https://github.com/jesdga95/basalt</link>
-      <description>[C++] Local inference engine optimized for NVIDIA Blackwell (2,308 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[C++] Local inference engine optimized for NVIDIA Blackwell (2,859 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
-      <title>andrewyng/openworker [Python] — 2,660 stars this week</title>
+      <title>andrewyng/openworker [Python] — 2,909 stars this week</title>
       <link>https://github.com/andrewyng/openworker</link>
-      <description>[Python] No description (2,660 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[Python] No description (2,909 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
     </item>
     <item>
-      <title>Niko1221/Strata [C++] — 8,593 stars this week</title>
+      <title>VoltAgent/awesome-design-md — 6,790 stars this week</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <description>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. (6,790 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
+    </item>
+    <item>
+      <title>Niko1221/Strata [C++] — 9,398 stars this week</title>
       <link>https://github.com/Niko1221/Strata</link>
-      <description>[C++] Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. (8,593 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[C++] Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. (9,398 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Niko1221/Strata</guid>
     </item>
     <item>
-      <title>stablyai/orca [TypeScript] — 17,969 stars this week</title>
-      <link>https://github.com/stablyai/orca</link>
-      <description>[TypeScript] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (17,969 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/stablyai/orca</guid>
-    </item>
-    <item>
-      <title>jundot/omlx [Python] — 1,097 stars this week</title>
-      <link>https://github.com/jundot/omlx</link>
-      <description>[Python] LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar (1,097 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
-    </item>
-    <item>
-      <title>bitcoin/bitcoin [C++] — 1,541 stars this week</title>
+      <title>bitcoin/bitcoin [C++] — 1,566 stars this week</title>
       <link>https://github.com/bitcoin/bitcoin</link>
-      <description>[C++] Bitcoin Core integration/staging tree (1,541 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[C++] Bitcoin Core integration/staging tree (1,566 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/bitcoin/bitcoin</guid>
     </item>
     <item>
-      <title>Infisical/infisical [TypeScript] — 2,562 stars this week</title>
+      <title>stablyai/orca [TypeScript] — 18,651 stars this week</title>
+      <link>https://github.com/stablyai/orca</link>
+      <description>[TypeScript] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (18,651 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+    </item>
+    <item>
+      <title>jundot/omlx [Python] — 1,179 stars this week</title>
+      <link>https://github.com/jundot/omlx</link>
+      <description>[Python] LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar (1,179 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/jundot/omlx</guid>
+    </item>
+    <item>
+      <title>Infisical/infisical [TypeScript] — 2,610 stars this week</title>
       <link>https://github.com/Infisical/infisical</link>
-      <description>[TypeScript] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. (2,562 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[TypeScript] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. (2,610 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Infisical/infisical</guid>
     </item>
     <item>
-      <title>anthropics/formal-math [Lean] — 750 stars this week</title>
-      <link>https://github.com/anthropics/formal-math</link>
-      <description>[Lean] No description (750 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/anthropics/formal-math</guid>
+      <title>laravel/rust [TypeScript] — 945 stars this week</title>
+      <link>https://github.com/laravel/rust</link>
+      <description>[TypeScript] Laravel Rust is a full-stack web framework for ambitious applications. (945 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/laravel/rust</guid>
     </item>
     <item>
-      <title>cursor/plugins [TypeScript] — 1,758 stars this week</title>
-      <link>https://github.com/cursor/plugins</link>
-      <description>[TypeScript] Cursor plugin specification and official plugins (1,758 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
+      <title>laravel/rust-framework [Rust] — 349 stars this week</title>
+      <link>https://github.com/laravel/rust-framework</link>
+      <description>Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust. (349 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/laravel/rust-framework</guid>
     </item>
     <item>
-      <title>ArnasDon/wacrm [TypeScript] — 1,118 stars this week</title>
+      <title>ArnasDon/wacrm [TypeScript] — 1,372 stars this week</title>
       <link>https://github.com/ArnasDon/wacrm</link>
-      <description>[TypeScript] Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. (1,118 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[TypeScript] Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. (1,372 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/ArnasDon/wacrm</guid>
     </item>
     <item>
-      <title>tt-a1i/archify [JavaScript] — 4,378 stars this week</title>
+      <title>BitterSecurity/Decepticon [Python] — 3,337 stars this week</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <description>[Python] Autonomous Hacking Agent for Red Team (3,337 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+    </item>
+    <item>
+      <title>cursor/plugins [TypeScript] — 1,756 stars this week</title>
+      <link>https://github.com/cursor/plugins</link>
+      <description>[TypeScript] Cursor plugin specification and official plugins (1,756 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
+    </item>
+    <item>
+      <title>unslothai/unsloth [Python] — 2,496 stars this week</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <description>[Python] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. (2,496 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
+    </item>
+    <item>
+      <title>tt-a1i/archify [JavaScript] — 4,584 stars this week</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <description>[JavaScript] Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (4,378 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[JavaScript] Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (4,584 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/tt-a1i/archify</guid>
     </item>
     <item>
-      <title>mvanhorn/last30days-skill [Python] — 3,451 stars this week</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>[Python] The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. (3,451 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mvanhorn/last30days-skill</guid>
-    </item>
-    <item>
-      <title>figma/mcp-server-guide [Python] — 268 stars this week</title>
+      <title>figma/mcp-server-guide [Python] — 304 stars this week</title>
       <link>https://github.com/figma/mcp-server-guide</link>
-      <description>[Python] A guide on how to use the Figma MCP server (268 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[Python] A guide on how to use the Figma MCP server (304 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/figma/mcp-server-guide</guid>
     </item>
     <item>
-      <title>Asymptote-Labs/agent-beacon [Go] — 654 stars this week</title>
-      <link>https://github.com/Asymptote-Labs/agent-beacon</link>
-      <description>[Go] The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (654 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Asymptote-Labs/agent-beacon</guid>
-    </item>
-    <item>
-      <title>kunkundi/crossdesk [C++] — 2,241 stars this week</title>
-      <link>https://github.com/kunkundi/crossdesk</link>
-      <description>[C++] A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 (2,241 stars this week)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/kunkundi/crossdesk</guid>
+      <title>langbot-app/LangBot [Python] — 1,916 stars this week</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <description>[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (1,916 stars this week)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
     </item>
   </channel>
 </rss>

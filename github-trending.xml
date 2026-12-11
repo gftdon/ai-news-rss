@@ -5,90 +5,90 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:34:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:58:59 GMT</lastBuildDate>
     <item>
-      <title>magnitudedev/magnitude [Rust] — 1,598 stars today</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (1,598 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon [Python] — 601 stars today</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>[Python] Autonomous Hacking Agent for Red Team (601 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-    </item>
-    <item>
-      <title>unslothai/unsloth [Python] — 344 stars today</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <description>[Python] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. (344 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
-    </item>
-    <item>
-      <title>hindsightai/hindsight [Python] — 1,573 stars today</title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <description>[Python] Hindsight: Agent Memory That Learns (1,573 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
-    </item>
-    <item>
-      <title>ruvnet/ruflo [TypeScript] — 465 stars today</title>
-      <link>https://github.com/ruvnet/ruflo</link>
-      <description>[TypeScript] 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated (465 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/ruvnet/ruflo</guid>
-    </item>
-    <item>
-      <title>mksglu/context-mode [JavaScript] — 114 stars today</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (114 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
-    </item>
-    <item>
-      <title>PurpleDoubleD/locally-uncensored [TypeScript] — 504 stars today</title>
-      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
-      <description>[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. (504 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/PurpleDoubleD/locally-uncensored</guid>
-    </item>
-    <item>
-      <title>langbot-app/LangBot [Python] — 265 stars today</title>
+      <title>langbot-app/LangBot [Python] — 832 stars today</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>[Python] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (265 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (832 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
     </item>
     <item>
-      <title>ethanplusai/sellbird [Python] — 264 stars today</title>
-      <link>https://github.com/ethanplusai/sellbird</link>
-      <description>[Python] Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. (264 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/ethanplusai/sellbird</guid>
+      <title>magnitudedev/magnitude [Rust] — 1,741 stars today</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (1,741 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
     </item>
     <item>
-      <title>rancher/rancher [Go] — 169 stars today</title>
-      <link>https://github.com/rancher/rancher</link>
-      <description>[Go] Complete container management platform (169 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/rancher/rancher</guid>
+      <title>mksglu/context-mode [JavaScript] — 438 stars today</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (438 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
     </item>
     <item>
-      <title>XiaomingX/ai-money-maker-handbook [CSS] — 232 stars today</title>
+      <title>forcedotcom/sf-skills [Python] — 6 stars today</title>
+      <link>https://github.com/forcedotcom/sf-skills</link>
+      <description>[Python] Salesforce&apos;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. (6 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/forcedotcom/sf-skills</guid>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent [Python] — 384 stars today</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <description>[Python] The agent that grows with you (384 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
+    </item>
+    <item>
+      <title>hindsightai/hindsight [Python] — 2,235 stars today</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <description>[Python] Hindsight: Agent Memory That Learns (2,235 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/hindsightai/hindsight</guid>
+    </item>
+    <item>
+      <title>XiaomingX/ai-money-maker-handbook [CSS] — 1,184 stars today</title>
       <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
-      <description>[CSS] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. (232 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[CSS] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. (1,184 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/XiaomingX/ai-money-maker-handbook</guid>
     </item>
     <item>
-      <title>elastic/elasticsearch [Java] — 202 stars today</title>
+      <title>zed-industries/gpui [Rust] — 948 stars today</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (948 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/zed-industries/gpui</guid>
+    </item>
+    <item>
+      <title>koala73/worldmonitor [TypeScript] — 239 stars today</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <description>[TypeScript] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. (239 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/koala73/worldmonitor</guid>
+    </item>
+    <item>
+      <title>MiniMax-AI/minimax-code [TypeScript] — 201 stars today</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <description>[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints (201 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
+    </item>
+    <item>
+      <title>elastic/elasticsearch [Java] — 238 stars today</title>
       <link>https://github.com/elastic/elasticsearch</link>
-      <description>[Java] Free and Open Source, Distributed, RESTful Search Engine (202 stars today)</description>
-      <pubDate>Thu, 10 Dec 2026 08:34:11 GMT</pubDate>
+      <description>[Java] Free and Open Source, Distributed, RESTful Search Engine (238 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/elastic/elasticsearch</guid>
+    </item>
+    <item>
+      <title>PurpleDoubleD/locally-uncensored [TypeScript] — 1,102 stars today</title>
+      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
+      <description>[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. (1,102 stars today)</description>
+      <pubDate>Fri, 11 Dec 2026 01:58:59 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/PurpleDoubleD/locally-uncensored</guid>
     </item>
   </channel>
 </rss>

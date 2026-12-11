@@ -5,7 +5,28 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:34:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:58:58 GMT</lastBuildDate>
+    <item>
+      <title>Investing in San Francisco</title>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <description>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</description>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
+    </item>
+    <item>
+      <title>Honoring human rights defenders</title>
+      <link>https://openai.com/index/honoring-human-rights-defenders</link>
+      <description>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
+    </item>
+    <item>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+    </item>
     <item>
       <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
       <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
@@ -124,27 +145,6 @@
       <description>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.</description>
       <pubDate>Mon, 23 Nov 2026 21:20:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/introducing-shirudo</guid>
-    </item>
-    <item>
-      <title>Perplexity and Intelligence</title>
-      <link>https://openai.com/index/perplexity-and-intelligence</link>
-      <description>How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/perplexity-and-intelligence</guid>
-    </item>
-    <item>
-      <title>Combatting adversarial distillation</title>
-      <link>https://openai.com/index/combatting-adversarial-distillation</link>
-      <description>OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.</description>
-      <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/combatting-adversarial-distillation</guid>
-    </item>
-    <item>
-      <title>Can AI help scientists identify promising drug candidates?</title>
-      <link>https://openai.com/index/introducing-medchembench</link>
-      <description>MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-medchembench</guid>
     </item>
   </channel>
 </rss>

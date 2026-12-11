@@ -5,7 +5,14 @@
     <link>https://qwen.ai/research</link>
     <description>Latest research and model releases from Qwen (Alibaba Cloud)</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:34:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:58:59 GMT</lastBuildDate>
+    <item>
+      <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
+      <link>https://qwen.ai/blog?id=qwen-svg</link>
+      <description>A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into late...</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-svg</guid>
+    </item>
     <item>
       <title>Qwen4-Max: Your New Teammate Has Arrived</title>
       <link>https://qwen.ai/blog?id=qwen4-max</link>
@@ -138,13 +145,6 @@
       <description>Interpretability research has emerged as a critical area for understanding LLM behaviors, informing performance optimization, and enabling more controllable model outputs. Today, we are excited to introduce Qwen-Scope, an interpretability toolkit trained on the Qwen3 and Qwen3.5 series models. Sp...</description>
       <pubDate>Thu, 30 Apr 2026 04:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-scope</guid>
-    </item>
-    <item>
-      <title>FlashQLA: CP-/Bwd-Friendly Fused Linear Attention Kernels for GDN</title>
-      <link>https://qwen.ai/blog?id=flashqla</link>
-      <description>.katex-display &gt; .katex { font-size: 1.1em; } .katex { font-size: 1.1em; } table .katex { font-size: 1.1em; } Following the release of Qwen3-Next, Gated Delta Network (GDN) has become the workhorse attention layer across the Qwen family — from Qwen3-Next-80B-A3B all the way to the subsequent Qwen...</description>
-      <pubDate>Tue, 28 Apr 2026 02:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://qwen.ai/blog?id=flashqla</guid>
     </item>
   </channel>
 </rss>
