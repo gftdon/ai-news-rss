@@ -5,7 +5,35 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:37:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:28:20 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
+    </item>
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+    </item>
+    <item>
+      <title>Is insurance the answer?</title>
+      <link>https://openai.com/index/is-insurance-the-answer</link>
+      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+    </item>
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://openai.com/index/preserving-human-understanding</link>
+      <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
+    </item>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -117,34 +145,6 @@
       <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-    </item>
-    <item>
-      <title>OpenAI and AWS expand partnership at re:Invent</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-    </item>
-    <item>
-      <title>People must remain in control of the future</title>
-      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-      <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
-    </item>
-    <item>
-      <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-      <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
-    </item>
-    <item>
-      <title>Searching for distant planets with Astra</title>
-      <link>https://openai.com/index/searching-for-distant-planets-with-astra</link>
-      <description>See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.</description>
-      <pubDate>Tue, 24 Nov 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/searching-for-distant-planets-with-astra</guid>
     </item>
   </channel>
 </rss>
