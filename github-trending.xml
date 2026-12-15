@@ -5,97 +5,83 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:28:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:01:22 GMT</lastBuildDate>
     <item>
-      <title>heygen-com/hyperframes [TypeScript] — 1,923 stars today</title>
+      <title>BitterSecurity/Decepticon [Python] — 1,689 stars today</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <description>[Python] Autonomous Hacking Agent for Red Team (1,689 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+    </item>
+    <item>
+      <title>heygen-com/hyperframes [TypeScript] — 3,188 stars today</title>
       <link>https://github.com/heygen-com/hyperframes</link>
-      <description>[TypeScript] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (1,923 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
+      <description>[TypeScript] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (3,188 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
     </item>
     <item>
-      <title>mksglu/context-mode [JavaScript] — 1,524 stars today</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (1,524 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
-    </item>
-    <item>
-      <title>abhinavxd/libredesk [Go] — 773 stars today</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <description>[Go] Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (773 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/abhinavxd/libredesk</guid>
-    </item>
-    <item>
-      <title>horizon-rust/horizon [Rust] — 131 stars today</title>
-      <link>https://github.com/horizon-rust/horizon</link>
-      <description>Minecraft 26.3 rewritten in Rust. (131 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/horizon-rust/horizon</guid>
-    </item>
-    <item>
-      <title>openai/skills [Python] — 185 stars today</title>
-      <link>https://github.com/openai/skills</link>
-      <description>[Python] Skills Catalog for Codex (185 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/openai/skills</guid>
-    </item>
-    <item>
-      <title>Alishahryar1/free-claude-code [Python] — 500 stars today</title>
-      <link>https://github.com/Alishahryar1/free-claude-code</link>
-      <description>[Python] Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) (500 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Alishahryar1/free-claude-code</guid>
-    </item>
-    <item>
-      <title>twobirdsfly/Hentai-Park [TypeScript] — 3,388 stars today</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>[TypeScript] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls (3,388 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/twobirdsfly/Hentai-Park</guid>
-    </item>
-    <item>
-      <title>AlexsJones/llmfit [Rust] — 553 stars today</title>
-      <link>https://github.com/AlexsJones/llmfit</link>
-      <description>[Rust] Hundreds of models &amp; providers. One command to find what runs on your hardware. (553 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-    </item>
-    <item>
-      <title>KeygraphHQ/shannon [TypeScript] — 672 stars today</title>
-      <link>https://github.com/KeygraphHQ/shannon</link>
-      <description>[TypeScript] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (672 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
-    </item>
-    <item>
-      <title>NousResearch/hermes-agent [Python] — 676 stars today</title>
+      <title>NousResearch/hermes-agent [Python] — 671 stars today</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>[Python] The agent that grows with you (676 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
+      <description>[Python] The agent that grows with you (671 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
     </item>
     <item>
-      <title>qbittorrent/qBittorrent [C++] — 110 stars today</title>
-      <link>https://github.com/qbittorrent/qBittorrent</link>
-      <description>[C++] qBittorrent BitTorrent client (110 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/qbittorrent/qBittorrent</guid>
+      <title>horizon-rust/horizon [Rust] — 1,215 stars today</title>
+      <link>https://github.com/horizon-rust/horizon</link>
+      <description>Minecraft 26.3 rewritten in Rust. (1,215 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/horizon-rust/horizon</guid>
     </item>
     <item>
-      <title>openai/openai-cookbook [Jupyter Notebook] — 70 stars today</title>
-      <link>https://github.com/openai/openai-cookbook</link>
-      <description>[Jupyter Notebook] Examples and guides for using the OpenAI API (70 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/openai/openai-cookbook</guid>
+      <title>twobirdsfly/Hentai-Park [TypeScript] — 2,655 stars today</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <description>[TypeScript] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls (2,655 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/twobirdsfly/Hentai-Park</guid>
     </item>
     <item>
-      <title>Genymobile/scrcpy [C] — 310 stars today</title>
-      <link>https://github.com/Genymobile/scrcpy</link>
-      <description>[C] Display and control your Android device (310 stars today)</description>
-      <pubDate>Mon, 14 Dec 2026 23:28:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Genymobile/scrcpy</guid>
+      <title>obra/superpowers [Shell] — 589 stars today</title>
+      <link>https://github.com/obra/superpowers</link>
+      <description>[Shell] An agentic skills framework &amp; software development methodology that works. (589 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
+    </item>
+    <item>
+      <title>mksglu/context-mode [JavaScript] — 970 stars today</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (970 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
+    </item>
+    <item>
+      <title>shiyu-coder/Kronos [Python] — 109 stars today</title>
+      <link>https://github.com/shiyu-coder/Kronos</link>
+      <description>[Python] Kronos: A Foundation Model for the Language of Financial Markets (109 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/shiyu-coder/Kronos</guid>
+    </item>
+    <item>
+      <title>mattpocock/skills [Shell] — 904 stars today</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (904 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
+    </item>
+    <item>
+      <title>danieldaeschle/rusty-teams [Rust] — 616 stars today</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <description>[Rust] A fast, native Microsoft Teams chat client. (616 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/danieldaeschle/rusty-teams</guid>
+    </item>
+    <item>
+      <title>openai/plugins [JavaScript] — 232 stars today</title>
+      <link>https://github.com/openai/plugins</link>
+      <description>[JavaScript] OpenAI Plugins (232 stars today)</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
     </item>
   </channel>
 </rss>

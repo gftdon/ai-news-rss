@@ -5,7 +5,7 @@
     <link>https://seed.bytedance.com/en</link>
     <description>Latest AI research papers from ByteDance Seed</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:28:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:01:22 GMT</lastBuildDate>
     <item>
       <title>OpGuard: Bitwise Alignment for Precise and General Debugging of Production LLM Training</title>
       <link>https://seed.bytedance.com/en/public_papers/opguard-bitwise-alignment-for-precise-and-general-debugging-of-production-llm-training</link>
@@ -138,6 +138,13 @@
       <description>Chunked KV-cache compression reduces the memory and attention costs of long-context inference by compressing windows of consecutive tokens into fewer cache entries at a fixed stride. Such compression also introduces a new positional coordinate: a token&apos;s phase, or its position relative to compression-window boundaries. We uncover a systematic asymmetry in models using such compression: the same information can be easy to retrieve at one phase and difficult at another. We call this periodic va...</description>
       <pubDate>Mon, 28 Sep 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://seed.bytedance.com/en/public_papers/periodic-weak-spots-phase-sensitivity-from-chunked-kv-cache-compression</guid>
+    </item>
+    <item>
+      <title>Block Sparse Attention with Log-Linear Complexity</title>
+      <link>https://seed.bytedance.com/en/public_papers/block-sparse-attention-with-log-linear-complexity</link>
+      <description>Scaling language models to long contexts is limited by the quadratic cost of self-attention. Block sparse attention offers an efficient alternative, but selecting the retained blocks remains a bottleneck. Conventional block selection requires scoring all query-block pairs and therefore remains quadratic in sequence length. To address this issue, we propose PISA, a block-sparse attention mechanism that employs a pyramid Top-$K$ selection strategy. The main idea is to gradually narrow down the ...</description>
+      <pubDate>Fri, 25 Sep 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://seed.bytedance.com/en/public_papers/block-sparse-attention-with-log-linear-complexity</guid>
     </item>
   </channel>
 </rss>
