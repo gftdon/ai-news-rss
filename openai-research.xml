@@ -5,7 +5,21 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:01:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:36 GMT</lastBuildDate>
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+    </item>
     <item>
       <title>AI use is accelerating. So is the gap between companies.</title>
       <link>https://openai.com/index/enterprise-ai-in-2027</link>
@@ -131,20 +145,6 @@
       <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
       <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
-    </item>
-    <item>
-      <title>Joint statement on transition to post-quantum cryptography</title>
-      <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
-      <description>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</description>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
-    </item>
-    <item>
-      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</description>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
     </item>
   </channel>
 </rss>

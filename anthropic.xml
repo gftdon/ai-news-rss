@@ -5,7 +5,21 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:01:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:36 GMT</lastBuildDate>
+    <item>
+      <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+    </item>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+    </item>
     <item>
       <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
       <link>https://www.anthropic.com/news/risk-report-updates</link>
@@ -159,20 +173,6 @@
       <description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</description>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
-    </item>
-    <item>
-      <title>Expanding the Cyber Verification Program</title>
-      <link>https://www.anthropic.com/news/cyber-verification-program</link>
-      <description>We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.</description>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/cyber-verification-program</guid>
-    </item>
-    <item>
-      <title>Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap</title>
-      <link>https://www.anthropic.com/news/claude-frontier-academy</link>
-      <description>Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-frontier-academy</guid>
     </item>
   </channel>
 </rss>
