@@ -5,7 +5,14 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:53:16 GMT</lastBuildDate>
+    <item>
+      <title>Advancing the Model Hardware Standard with Arm</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+    </item>
     <item>
       <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
       <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
@@ -166,13 +173,6 @@
       <description>Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/news/genesis-mission-commitment</guid>
-    </item>
-    <item>
-      <title>Introducing Claude Haiku 5.5</title>
-      <link>https://www.anthropic.com/claude-haiku-5-5</link>
-      <description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</description>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/claude-haiku-5-5</guid>
     </item>
   </channel>
 </rss>
