@@ -5,20 +5,20 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:10:22 GMT</lastBuildDate>
-    <item>
-      <title>Dynamic Weird Machine Programming</title>
-      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-      <description>&lt;p&gt;OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 14:30:04 GMT</lastBuildDate>
     <item>
       <title>The judgement bubble</title>
       <link>https://openai.com/index/the-judgement-bubble</link>
       <description>&lt;p&gt;Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.&lt;/p&gt;</description>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description>&lt;p&gt;OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
     </item>
     <item>
       <title>AI use is accelerating. So is the gap between companies.</title>
