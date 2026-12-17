@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:30:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:16:35 GMT</lastBuildDate>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <description>&lt;p&gt;OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
+    </item>
     <item>
       <title>The judgement bubble</title>
       <link>https://openai.com/index/the-judgement-bubble</link>
@@ -138,13 +145,6 @@
       <description>&lt;p&gt;We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.&lt;/p&gt;</description>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
-    </item>
-    <item>
-      <title>The demand for frontier intelligence</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <description>&lt;p&gt;OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
     </item>
   </channel>
 </rss>

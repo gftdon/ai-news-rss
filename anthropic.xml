@@ -5,7 +5,14 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:30:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:16:35 GMT</lastBuildDate>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+    </item>
     <item>
       <title>Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
@@ -166,13 +173,6 @@
       <description>We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/news/2026-usage-policy-update</guid>
-    </item>
-    <item>
-      <title>Building on our commitment to American scientific discovery</title>
-      <link>https://www.anthropic.com/news/genesis-mission-commitment</link>
-      <description>Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/genesis-mission-commitment</guid>
     </item>
   </channel>
 </rss>
