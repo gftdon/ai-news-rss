@@ -5,83 +5,97 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:30:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:17:51 GMT</lastBuildDate>
     <item>
-      <title>openai/plugins [JavaScript] — 1,248 stars today</title>
-      <link>https://github.com/openai/plugins</link>
-      <description>[JavaScript] OpenAI Plugins (1,248 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
-    </item>
-    <item>
-      <title>mattpocock/skills [Shell] — 1,347 stars today</title>
+      <title>mattpocock/skills [Shell] — 1,242 stars today</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (1,347 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
+      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (1,242 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
     </item>
     <item>
-      <title>shanraisshan/claude-code-best-practice [HTML] — 1,265 stars today</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>[HTML] from vibe coding to agentic engineering - practice makes claude perfect (1,265 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/shanraisshan/claude-code-best-practice</guid>
+      <title>Leonxlnx/cinetic [TypeScript] — 768 stars today</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <description>[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. (768 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
     </item>
     <item>
-      <title>google-gemini/gemini-skills [Python] — 265 stars today</title>
+      <title>openai/plugins [JavaScript] — 1,117 stars today</title>
+      <link>https://github.com/openai/plugins</link>
+      <description>[JavaScript] OpenAI Plugins (1,117 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/openai/plugins</guid>
+    </item>
+    <item>
+      <title>php/php-src [C] — 17 stars today</title>
+      <link>https://github.com/php/php-src</link>
+      <description>[C] The PHP Interpreter (17 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/php/php-src</guid>
+    </item>
+    <item>
+      <title>google-gemini/gemini-skills [Python] — 711 stars today</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>[Python] Skills for the Gemini API, SDK and model/agent interactions (265 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
+      <description>[Python] Skills for the Gemini API, SDK and model/agent interactions (711 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/google-gemini/gemini-skills</guid>
     </item>
     <item>
-      <title>danieldaeschle/rusty-teams [Rust] — 670 stars today</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <description>[Rust] A fast, native Microsoft Teams chat client. (670 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/danieldaeschle/rusty-teams</guid>
-    </item>
-    <item>
-      <title>gofiber/fiber [Go] — 385 stars today</title>
-      <link>https://github.com/gofiber/fiber</link>
-      <description>⚡️ Express inspired web framework written in Go (385 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/gofiber/fiber</guid>
-    </item>
-    <item>
-      <title>commaai/openpilot [Python] — 218 stars today</title>
+      <title>commaai/openpilot [Python] — 715 stars today</title>
       <link>https://github.com/commaai/openpilot</link>
-      <description>[Python] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. (218 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
+      <description>[Python] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. (715 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/commaai/openpilot</guid>
     </item>
     <item>
-      <title>aquasecurity/trivy [Go] — 369 stars today</title>
+      <title>shanraisshan/claude-code-best-practice [HTML] — 1,179 stars today</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <description>[HTML] from vibe coding to agentic engineering - practice makes claude perfect (1,179 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/shanraisshan/claude-code-best-practice</guid>
+    </item>
+    <item>
+      <title>obra/superpowers [Shell] — 715 stars today</title>
+      <link>https://github.com/obra/superpowers</link>
+      <description>[Shell] An agentic skills framework &amp; software development methodology that works. (715 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
+    </item>
+    <item>
+      <title>unitycatalog/unitycatalog [Java] — 137 stars today</title>
+      <link>https://github.com/unitycatalog/unitycatalog</link>
+      <description>[Java] Open, Multi-modal Catalog for Data &amp; AI (137 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/unitycatalog/unitycatalog</guid>
+    </item>
+    <item>
+      <title>fastrepl/anarlog [Rust] — 16 stars today</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. (16 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
+    </item>
+    <item>
+      <title>aquasecurity/trivy [Go] — 320 stars today</title>
       <link>https://github.com/aquasecurity/trivy</link>
-      <description>[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more (369 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
+      <description>[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more (320 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/aquasecurity/trivy</guid>
     </item>
     <item>
-      <title>Zaneris/passenger [C#] — 386 stars today</title>
-      <link>https://github.com/Zaneris/passenger</link>
-      <description>A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use. (386 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Zaneris/passenger</guid>
+      <title>vllm-project/vllm-ascend [Python] — 136 stars today</title>
+      <link>https://github.com/vllm-project/vllm-ascend</link>
+      <description>[Python] Community maintained hardware plugin for vLLM on Huawei Ascend (136 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/vllm-project/vllm-ascend</guid>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon [Python] — 1,419 stars today</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>[Python] Autonomous Hacking Agent for Red Team (1,419 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-    </item>
-    <item>
-      <title>obra/superpowers [Shell] — 571 stars today</title>
-      <link>https://github.com/obra/superpowers</link>
-      <description>[Shell] An agentic skills framework &amp; software development methodology that works. (571 stars today)</description>
-      <pubDate>Fri, 18 Dec 2026 08:30:06 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
+      <title>NVIDIA/physicsnemo [Python] — 37 stars today</title>
+      <link>https://github.com/NVIDIA/physicsnemo</link>
+      <description>[Python] PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models (37 stars today)</description>
+      <pubDate>Fri, 18 Dec 2026 15:17:51 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/NVIDIA/physicsnemo</guid>
     </item>
   </channel>
 </rss>
