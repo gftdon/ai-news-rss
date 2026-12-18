@@ -5,7 +5,28 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:17:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:52:12 GMT</lastBuildDate>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <description>&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+    </item>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <description>&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+    </item>
     <item>
       <title>Global post-election report</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -124,27 +145,6 @@
       <description>&lt;p&gt;Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-    </item>
-    <item>
-      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-      <description>&lt;p&gt;OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.&lt;/p&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
-    </item>
-    <item>
-      <title>Expanding AI access for California’s public servants</title>
-      <link>https://openai.com/index/expanding-ai-access-california-government</link>
-      <description>&lt;p&gt;Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
-    </item>
-    <item>
-      <title>How we measure alignment</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <description>&lt;p&gt;We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.&lt;/p&gt;</description>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
     </item>
   </channel>
 </rss>
