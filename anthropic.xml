@@ -5,7 +5,14 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:18:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:22:39 GMT</lastBuildDate>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+    </item>
     <item>
       <title>Introducing Claude Conjectures</title>
       <link>https://www.anthropic.com/conjectures</link>
@@ -166,13 +173,6 @@
       <description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-cyber-mission</guid>
-    </item>
-    <item>
-      <title>2026 Usage Policy update</title>
-      <link>https://www.anthropic.com/news/2026-usage-policy-update</link>
-      <description>We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/2026-usage-policy-update</guid>
     </item>
   </channel>
 </rss>
