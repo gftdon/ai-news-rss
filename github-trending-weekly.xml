@@ -5,111 +5,97 @@
     <link>https://github.com/trending?since=weekly</link>
     <description>Weekly trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:41:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:33:26 GMT</lastBuildDate>
     <item>
       <title>BitterSecurity/Decepticon [Python] — 9,491 stars this week</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <description>[Python] Autonomous Hacking Agent for Red Team (9,491 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
+    </item>
+    <item>
+      <title>Leonxlnx/cinetic [TypeScript] — 4,287 stars this week</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <description>[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. (4,287 stars this week)</description>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
     </item>
     <item>
       <title>openai/plugins [JavaScript] — 3,746 stars this week</title>
       <link>https://github.com/openai/plugins</link>
       <description>[JavaScript] OpenAI Plugins (3,746 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/openai/plugins</guid>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice [HTML] — 4,495 stars this week</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
       <description>[HTML] from vibe coding to agentic engineering - practice makes claude perfect (4,495 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/shanraisshan/claude-code-best-practice</guid>
     </item>
     <item>
       <title>twobirdsfly/Hentai-Park [TypeScript] — 10,070 stars this week</title>
       <link>https://github.com/twobirdsfly/Hentai-Park</link>
       <description>[TypeScript] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls (10,070 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/twobirdsfly/Hentai-Park</guid>
     </item>
     <item>
       <title>Ray-lea/Argus [Rust] — 11,319 stars this week</title>
       <link>https://github.com/Ray-lea/Argus</link>
       <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. (11,319 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Ray-lea/Argus</guid>
-    </item>
-    <item>
-      <title>Leonxlnx/cinetic [TypeScript] — 4,287 stars this week</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. (4,287 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
-    </item>
-    <item>
-      <title>mksglu/context-mode [JavaScript] — 4,725 stars this week</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>[JavaScript] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (4,725 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
-    </item>
-    <item>
-      <title>abhinavxd/libredesk [Go] — 1,662 stars this week</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <description>[Go] Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (1,662 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/abhinavxd/libredesk</guid>
     </item>
     <item>
       <title>google-gemini/gemini-skills [Python] — 2,090 stars this week</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
       <description>[Python] Skills for the Gemini API, SDK and model/agent interactions (2,090 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/google-gemini/gemini-skills</guid>
+    </item>
+    <item>
+      <title>deepseek-ai/3FS [C++] — 419 stars this week</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <description>[C++] A high-performance distributed file system designed to address the challenges of AI training and inference workloads. (419 stars this week)</description>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/deepseek-ai/3FS</guid>
+    </item>
+    <item>
+      <title>mattpocock/skills [Shell] — 7,773 stars this week</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (7,773 stars this week)</description>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
     </item>
     <item>
       <title>magnitudedev/magnitude [Rust] — 4,510 stars this week</title>
       <link>https://github.com/magnitudedev/magnitude</link>
       <description>[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (4,510 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
     </item>
     <item>
       <title>NousResearch/hermes-agent [Python] — 3,706 stars this week</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <description>[Python] The agent that grows with you (3,706 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
     </item>
     <item>
-      <title>langbot-app/LangBot [Python] — 1,952 stars this week</title>
-      <link>https://github.com/langbot-app/LangBot</link>
-      <description>[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica (1,952 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+      <title>horizon-rust/horizon [Rust] — 3,324 stars this week</title>
+      <link>https://github.com/horizon-rust/horizon</link>
+      <description>Minecraft 26.3 rewritten in Rust. (3,324 stars this week)</description>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/horizon-rust/horizon</guid>
     </item>
     <item>
-      <title>shiyu-coder/Kronos [Python] — 1,507 stars this week</title>
-      <link>https://github.com/shiyu-coder/Kronos</link>
-      <description>[Python] Kronos: A Foundation Model for the Language of Financial Markets (1,507 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/shiyu-coder/Kronos</guid>
-    </item>
-    <item>
-      <title>mattpocock/skills [Shell] — 7,773 stars this week</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (7,773 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-    </item>
-    <item>
-      <title>stablyai/orca [TypeScript] — 19,558 stars this week</title>
-      <link>https://github.com/stablyai/orca</link>
-      <description>[TypeScript] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (19,558 stars this week)</description>
-      <pubDate>Mon, 21 Dec 2026 09:41:15 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+      <title>fastrepl/anarlog [Rust] — 1,326 stars this week</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. (1,326 stars this week)</description>
+      <pubDate>Mon, 21 Dec 2026 19:33:26 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
     </item>
   </channel>
 </rss>

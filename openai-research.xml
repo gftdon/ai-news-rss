@@ -5,7 +5,28 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:41:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:33:25 GMT</lastBuildDate>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <description>&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/voyager</guid>
+    </item>
+    <item>
+      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <description>&lt;p&gt;In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
+    </item>
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <description>&lt;p&gt;OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+    </item>
     <item>
       <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
       <link>https://openai.com/index/human-oversight-of-ai-research</link>
@@ -124,27 +145,6 @@
       <description>&lt;p&gt;OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.&lt;/p&gt;</description>
       <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
-    </item>
-    <item>
-      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
-      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-      <description>&lt;p&gt;Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
-    </item>
-    <item>
-      <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
-      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-      <description>&lt;p&gt;Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-    </item>
-    <item>
-      <title>How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <description>&lt;p&gt;New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
     </item>
   </channel>
 </rss>
