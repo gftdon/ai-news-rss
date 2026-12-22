@@ -5,13 +5,27 @@
     <link>https://www.anthropic.com/news</link>
     <description>Latest news, announcements, and research from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:33:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:51:22 GMT</lastBuildDate>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+    </item>
     <item>
       <title>Updating Claude’s constitution</title>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
     </item>
     <item>
       <title>Expanding our safeguards on AI research</title>
@@ -159,20 +173,6 @@
       <description>Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.anthropic.com/news/2026-us-midterms</guid>
-    </item>
-    <item>
-      <title>Anthropic opens Singapore office and signs MOU with the Government of Singapore</title>
-      <link>https://www.anthropic.com/news/singapore-office-opening</link>
-      <description>Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/singapore-office-opening</guid>
-    </item>
-    <item>
-      <title>Strengthening our defenses against distillation attacks</title>
-      <link>https://www.anthropic.com/news/distillation-defenses</link>
-      <description>Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.</description>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anthropic.com/news/distillation-defenses</guid>
     </item>
   </channel>
 </rss>
