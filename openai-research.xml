@@ -5,7 +5,21 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:58:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:25:10 GMT</lastBuildDate>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <description>&lt;p&gt;Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+    </item>
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+    </item>
     <item>
       <title>Opening an OpenAI Office in Canada</title>
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
@@ -63,18 +77,18 @@
       <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
     </item>
     <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-    </item>
-    <item>
       <title>From better models to faster inference with Etched</title>
       <link>https://openai.com/index/faster-inference-with-etched</link>
       <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
     </item>
     <item>
       <title>Global post-election report</title>
@@ -84,18 +98,18 @@
       <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
     </item>
     <item>
-      <title>The judgement bubble</title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <description>&lt;p&gt;Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
-    </item>
-    <item>
       <title>Dynamic Weird Machine Programming</title>
       <link>https://openai.com/index/dynamic-weird-machine-programming</link>
       <description>&lt;p&gt;OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.&lt;/p&gt;</description>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+    </item>
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <description>&lt;p&gt;Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
     </item>
     <item>
       <title>AI use is accelerating. So is the gap between companies.</title>
@@ -131,20 +145,6 @@
       <description>&lt;p&gt;OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
-    </item>
-    <item>
-      <title>Introducing GPT‑6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <description>&lt;p&gt;We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
-    </item>
-    <item>
-      <title>Investing in San Francisco</title>
-      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
-      <description>&lt;p&gt;OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
     </item>
   </channel>
 </rss>
