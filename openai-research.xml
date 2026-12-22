@@ -5,7 +5,14 @@
     <link>https://openai.com/research/index/release/</link>
     <description>Latest research papers and model releases from OpenAI</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:16:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:58:29 GMT</lastBuildDate>
+    <item>
+      <title>Opening an OpenAI Office in Canada</title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <description>&lt;p&gt;OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
+    </item>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -56,18 +63,18 @@
       <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
     </item>
     <item>
-      <title>From better models to faster inference with Etched</title>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
-    </item>
-    <item>
       <title>Market beyond your means</title>
       <link>https://openai.com/index/market-beyond-your-means</link>
       <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+    </item>
+    <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
     </item>
     <item>
       <title>Global post-election report</title>
@@ -138,13 +145,6 @@
       <description>&lt;p&gt;OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.&lt;/p&gt;</description>
       <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
-    </item>
-    <item>
-      <title>Honoring human rights defenders</title>
-      <link>https://openai.com/index/honoring-human-rights-defenders</link>
-      <description>&lt;p&gt;On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
     </item>
   </channel>
 </rss>
