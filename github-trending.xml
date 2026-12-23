@@ -5,145 +5,138 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:50:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:56:45 GMT</lastBuildDate>
     <item>
       <title>NVIDIA/NOCA [Python] — 2,976 stars today</title>
       <link>https://github.com/NVIDIA/NOCA</link>
       <description>[Python] NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (2,976 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/NVIDIA/NOCA</guid>
     </item>
     <item>
       <title>google/GNM [Python] — 1,059 stars today</title>
       <link>https://github.com/google/GNM</link>
       <description>[Python] An open ecosystem of parametric human models and perception stacks, starting with GNM Head. (1,059 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/google/GNM</guid>
     </item>
     <item>
       <title>deepseek-ai/3FS [C++] — 494 stars today</title>
       <link>https://github.com/deepseek-ai/3FS</link>
       <description>[C++] A high-performance distributed file system designed to address the challenges of AI training and inference workloads. (494 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/deepseek-ai/3FS</guid>
     </item>
     <item>
       <title>google/skills [Python] — 430 stars today</title>
       <link>https://github.com/google/skills</link>
       <description>[Python] Agent Skills for Google products and technologies (430 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/google/skills</guid>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills [Python] — 539 stars today</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>[Python] 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (539 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/sickn33/agentic-awesome-skills</guid>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading [Python] — 744 stars today</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
       <description>[Python] &quot;Vibe-Trading: Your Personal Trading Agent&quot; (744 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/HKUDS/Vibe-Trading</guid>
     </item>
     <item>
       <title>NVIDIA/garak [Python] — 508 stars today</title>
       <link>https://github.com/NVIDIA/garak</link>
       <description>[Python] the LLM vulnerability scanner (508 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/NVIDIA/garak</guid>
     </item>
     <item>
       <title>google-research/harness2 [Python] — 839 stars today</title>
       <link>https://github.com/google-research/harness2</link>
       <description>[Python] No description (839 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/google-research/harness2</guid>
     </item>
     <item>
       <title>alibaba/open-code-review [Go] — 419 stars today</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <description>[Go] Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (419 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
     </item>
     <item>
       <title>openhackai/OpenHack [TypeScript] — 821 stars today</title>
       <link>https://github.com/openhackai/OpenHack</link>
       <description>[TypeScript] The #1 Open Source Pentest Harness (821 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/openhackai/OpenHack</guid>
     </item>
     <item>
       <title>MengTo/Skills [HTML] — 571 stars today</title>
       <link>https://github.com/MengTo/Skills</link>
       <description>[HTML] Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. (571 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/MengTo/Skills</guid>
     </item>
     <item>
       <title>1jehuang/jcode [Rust] — 269 stars today</title>
       <link>https://github.com/1jehuang/jcode</link>
       <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows (269 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
     </item>
     <item>
       <title>twbs/bootstrap [JavaScript] — 310 stars today</title>
       <link>https://github.com/twbs/bootstrap</link>
       <description>The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. (310 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/twbs/bootstrap</guid>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill [Python] — 1,255 stars today</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <description>[Python] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (1,255 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
     </item>
     <item>
       <title>fastrepl/anarlog [Rust] — 648 stars today</title>
       <link>https://github.com/fastrepl/anarlog</link>
       <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. (648 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
     </item>
     <item>
       <title>earendil-works/pi [TypeScript] — 534 stars today</title>
       <link>https://github.com/earendil-works/pi</link>
       <description>[TypeScript] AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI (534 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/earendil-works/pi</guid>
     </item>
     <item>
       <title>Jakubantalik/transitions.dev [HTML] — 495 stars today</title>
       <link>https://github.com/Jakubantalik/transitions.dev</link>
       <description>[HTML] UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. (495 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Jakubantalik/transitions.dev</guid>
     </item>
     <item>
       <title>vitejs/vite [TypeScript] — 291 stars today</title>
       <link>https://github.com/vitejs/vite</link>
       <description>[TypeScript] Next generation frontend tooling. It&apos;s fast! (291 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/vitejs/vite</guid>
     </item>
     <item>
       <title>Leonxlnx/cinetic [TypeScript] — 1,287 stars today</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <description>[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. (1,287 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Leonxlnx/cinetic</guid>
     </item>
     <item>
       <title>hacksider/Deep-Live-Cam [Python] — 858 stars today</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
       <description>[Python] real time face swap and one-click video deepfake with only a single image (858 stars today)</description>
-      <pubDate>Wed, 23 Dec 2026 15:50:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:56:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/hacksider/Deep-Live-Cam</guid>
     </item>
   </channel>
