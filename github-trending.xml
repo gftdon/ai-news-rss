@@ -5,104 +5,104 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:48:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:49:47 GMT</lastBuildDate>
     <item>
-      <title>ccch1mneyyy/dsh-Go [Dart] — 2,375 stars today</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <description>[Dart] dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 (2,375 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-Go</guid>
+      <title>Thysrael/Horizon [Python] — 1,295 stars today</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <description>[Python] 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达 (1,295 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
     </item>
     <item>
-      <title>google-gemini/demolab [JavaScript] — 870 stars today</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <description>[JavaScript] Skills, prompts, and scripts used to build and reproduce Gemini model demos (870 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
-    </item>
-    <item>
-      <title>alibaba/open-code-review [Go] — 469 stars today</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>[Go] Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (469 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
-    </item>
-    <item>
-      <title>mlflow/mlflow [Python] — 69 stars today</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <description>[Python] The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. (69 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/mlflow/mlflow</guid>
-    </item>
-    <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill [Python] — 1,962 stars today</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>[Python] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (1,962 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer [Python] — 1,504 stars today</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>[Python] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. (1,504 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
-    </item>
-    <item>
-      <title>Gamer92000/echo-dot-assist [C] — 281 stars today</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&apos;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. (281 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Gamer92000/echo-dot-assist</guid>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-TUI [TypeScript] — 83 stars today</title>
-      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
-      <description>[TypeScript] DSH&apos;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 (83 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-TUI</guid>
-    </item>
-    <item>
-      <title>pydantic/monty [Rust] — 294 stars today</title>
-      <link>https://github.com/pydantic/monty</link>
-      <description>A secure Python sandbox, written in Rust, for code written by AI. (294 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/pydantic/monty</guid>
-    </item>
-    <item>
-      <title>armanlife/arman-vpn-client [Go] — 340 stars today</title>
-      <link>https://github.com/armanlife/arman-vpn-client</link>
-      <description>[Go] Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. (340 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/armanlife/arman-vpn-client</guid>
-    </item>
-    <item>
-      <title>thesysdev/openui [TypeScript] — 354 stars today</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>[TypeScript] The Open Standard for Generative UI (354 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
-    </item>
-    <item>
-      <title>BerriAI/litellm [Python] — 271 stars today</title>
-      <link>https://github.com/BerriAI/litellm</link>
-      <description>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] (271 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/BerriAI/litellm</guid>
-    </item>
-    <item>
-      <title>0x0funky/agent-sprite-forge [Python] — 142 stars today</title>
+      <title>0x0funky/agent-sprite-forge [Python] — 519 stars today</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (142 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
+      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (519 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
     </item>
     <item>
-      <title>pingdotgg/t3code [TypeScript] — 1,281 stars today</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <description>[TypeScript] The best way to control Claude Code, Codex and more from any computer or phone (1,281 stars today)</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:28 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/pingdotgg/t3code</guid>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill [Python] — 1,280 stars today</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <description>[Python] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (1,280 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+    </item>
+    <item>
+      <title>google/or-tools [C++] — 127 stars today</title>
+      <link>https://github.com/google/or-tools</link>
+      <description>[C++] Google&apos;s Operations Research tools: (127 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/google/or-tools</guid>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer [Python] — 1,377 stars today</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <description>[Python] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. (1,377 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
+    </item>
+    <item>
+      <title>anthropics/claude-code-action [TypeScript] — 251 stars today</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <description>[TypeScript] No description (251 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code-action</guid>
+    </item>
+    <item>
+      <title>thesysdev/openui [TypeScript] — 910 stars today</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>[TypeScript] The Open Standard for Generative UI (910 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/thesysdev/openui</guid>
+    </item>
+    <item>
+      <title>alibaba/open-code-review [Go] — 437 stars today</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>[Go] Secure, fast, efficient, battle-tested at Alibaba&apos;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible. (437 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
+    </item>
+    <item>
+      <title>google-gemini/demolab [JavaScript] — 736 stars today</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <description>[JavaScript] Skills, prompts, and scripts used to build and reproduce Gemini model demos (736 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+    </item>
+    <item>
+      <title>future-agi/future-agi [Python] — 1,180 stars today</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <description>[Python] Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. (1,180 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/future-agi/future-agi</guid>
+    </item>
+    <item>
+      <title>sergebulaev/linkedin-skills [Python] — 33 stars today</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <description>[Python] Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. (33 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/sergebulaev/linkedin-skills</guid>
+    </item>
+    <item>
+      <title>meta/astryx [TypeScript] — 271 stars today</title>
+      <link>https://github.com/meta/astryx</link>
+      <description>[TypeScript] An open source design system that&apos;s fully customizable and agent ready (271 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/meta/astryx</guid>
+    </item>
+    <item>
+      <title>RxinnotRstar/Rxinns-video-museum [JavaScript] — 1,526 stars today</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <description>[JavaScript] 收录某些奇怪的视频。 (1,526 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/RxinnotRstar/Rxinns-video-museum</guid>
+    </item>
+    <item>
+      <title>opendatalab/MinerU [Python] — 51 stars today</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (51 stars today)</description>
+      <pubDate>Sat, 26 Dec 2026 13:49:47 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
     </item>
   </channel>
 </rss>
