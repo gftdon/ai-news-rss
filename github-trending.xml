@@ -5,97 +5,76 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:08:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:59:19 GMT</lastBuildDate>
     <item>
-      <title>Thysrael/Horizon [Python] — 1,579 stars today</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <description>[Python] 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 (1,579 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
-    </item>
-    <item>
-      <title>0x0funky/agent-sprite-forge [Python] — 770 stars today</title>
+      <title>0x0funky/agent-sprite-forge [Python] — 1,490 stars today</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (770 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
+      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (1,490 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
     </item>
     <item>
-      <title>Panniantong/Agent-Reach [Python] — 1,913 stars today</title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>[Python] Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (1,913 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/Panniantong/Agent-Reach</guid>
+      <title>Thysrael/Horizon [Python] — 1,851 stars today</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <description>[Python] 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 (1,851 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
     </item>
     <item>
-      <title>sergebulaev/linkedin-skills [Python] — 675 stars today</title>
-      <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>[Python] Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. (675 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/sergebulaev/linkedin-skills</guid>
+      <title>thisnick/agent-wechat [Rust] — 873 stars today</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <description>[Rust] Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端 (873 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/thisnick/agent-wechat</guid>
     </item>
     <item>
-      <title>google/or-tools [C++] — 649 stars today</title>
-      <link>https://github.com/google/or-tools</link>
-      <description>[C++] Google&apos;s Operations Research tools: (649 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/google/or-tools</guid>
+      <title>BitterSecurity/Decepticon [Python] — 1,547 stars today</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <description>[Python] Autonomous Hacking Agent for Red Team (1,547 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
     </item>
     <item>
-      <title>opendatalab/MinerU [Python] — 963 stars today</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (963 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
+      <title>NVIDIA/warp [Python] — 680 stars today</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning. (680 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/NVIDIA/warp</guid>
     </item>
     <item>
-      <title>google-gemini/demolab [JavaScript] — 504 stars today</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <description>[JavaScript] Skills, prompts, and scripts used to build and reproduce Gemini model demos (504 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
-    </item>
-    <item>
-      <title>openai/whisper [Python] — 204 stars today</title>
-      <link>https://github.com/openai/whisper</link>
-      <description>[Python] Robust Speech Recognition via Large-Scale Weak Supervision (204 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/openai/whisper</guid>
-    </item>
-    <item>
-      <title>yushui2022/Moltskin-Browser [Python] — 227 stars today</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <description>[Python] Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP). (227 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/yushui2022/Moltskin-Browser</guid>
-    </item>
-    <item>
-      <title>HeyPuter/everything [JavaScript] — 1,529 stars today</title>
-      <link>https://github.com/HeyPuter/everything</link>
-      <description>[JavaScript] We&apos;re rebuilding and open-sourcing the world’s software from scratch. (1,529 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/HeyPuter/everything</guid>
-    </item>
-    <item>
-      <title>agegr/pi-web [TypeScript] — 200 stars today</title>
-      <link>https://github.com/agegr/pi-web</link>
-      <description>[TypeScript] Web UI for the pi coding agent (200 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/agegr/pi-web</guid>
-    </item>
-    <item>
-      <title>lusor-ai/lusor [TypeScript] — 58 stars today</title>
+      <title>lusor-ai/lusor [TypeScript] — 922 stars today</title>
       <link>https://github.com/lusor-ai/lusor</link>
-      <description>[TypeScript] Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. (58 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
+      <description>[TypeScript] Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. (922 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/lusor-ai/lusor</guid>
     </item>
     <item>
-      <title>NVIDIA/warp [Python] — 230 stars today</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning. (230 stars today)</description>
-      <pubDate>Mon, 28 Dec 2026 06:08:12 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/NVIDIA/warp</guid>
+      <title>google/or-tools [C++] — 604 stars today</title>
+      <link>https://github.com/google/or-tools</link>
+      <description>[C++] Google&apos;s Operations Research tools: (604 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/google/or-tools</guid>
+    </item>
+    <item>
+      <title>Panniantong/Agent-Reach [Python] — 2,228 stars today</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <description>[Python] Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (2,228 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/Panniantong/Agent-Reach</guid>
+    </item>
+    <item>
+      <title>opendatalab/MinerU [Python] — 1,076 stars today</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (1,076 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
+    </item>
+    <item>
+      <title>sergebulaev/linkedin-skills [Python] — 911 stars today</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <description>[Python] Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. (911 stars today)</description>
+      <pubDate>Mon, 28 Dec 2026 16:59:19 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/sergebulaev/linkedin-skills</guid>
     </item>
   </channel>
 </rss>
