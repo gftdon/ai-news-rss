@@ -5,7 +5,14 @@
     <link>https://qwen.ai/research</link>
     <description>Latest research and model releases from Qwen (Alibaba Cloud)</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:59:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:35:34 GMT</lastBuildDate>
+    <item>
+      <title>Qwen-Image-3.5: From Generation to the 100th Edit</title>
+      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+      <description>Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing. A game of Chinese chess begins in a Shanghai alley and ends on a battlefield. An address grows one character at a time, a child tries on a succession of outfits, and a single chess piece takes us int...</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-image-3.5</guid>
+    </item>
     <item>
       <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
       <link>https://qwen.ai/blog?id=qwen-svg</link>
@@ -138,13 +145,6 @@
       <description>Qwen3.5-LiveTranslate-Flash is the latest simultaneous interpretation model in the Qwen family, built on top of Qwen3.5-Omni. It delivers real-time, multimodal translation that not only hears and translates speech, but also sees and understands visual context to produce more accurate translations...</description>
       <pubDate>Tue, 19 May 2026 09:40:00 GMT</pubDate>
       <guid isPermaLink="true">https://qwen.ai/blog?id=qwen3.5-livetranslate</guid>
-    </item>
-    <item>
-      <title>Qwen-Scope: Decoding Intelligence, Unleashing Potential</title>
-      <link>https://qwen.ai/blog?id=qwen-scope</link>
-      <description>Interpretability research has emerged as a critical area for understanding LLM behaviors, informing performance optimization, and enabling more controllable model outputs. Today, we are excited to introduce Qwen-Scope, an interpretability toolkit trained on the Qwen3 and Qwen3.5 series models. Sp...</description>
-      <pubDate>Thu, 30 Apr 2026 04:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-scope</guid>
     </item>
   </channel>
 </rss>

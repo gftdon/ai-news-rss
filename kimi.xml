@@ -5,7 +5,7 @@
     <link>https://www.kimi.com/en/blog/</link>
     <description>Latest research articles from Kimi / Moonshot AI</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:59:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:35:33 GMT</lastBuildDate>
     <item>
       <title>Kimi K3.2 Flash</title>
       <link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
@@ -78,10 +78,10 @@
     </item>
     <item>
       <title>Kimi-K2-Instruct-0905</title>
-      <link>https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905</link>
+      <link>https://www.kimi.com/en/blog/kimi-k2-instruct-0905</link>
       <description>Kimi-K2-Instruct-0905</description>
       <pubDate>Fri, 05 Sep 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-k2-instruct-0905</guid>
     </item>
     <item>
       <title>Kimi K2</title>
@@ -92,66 +92,66 @@
     </item>
     <item>
       <title>Kimi-Researcher</title>
-      <link>https://moonshotai.github.io/Kimi-Researcher/</link>
+      <link>https://www.kimi.com/en/blog/kimi-researcher</link>
       <description>Kimi-Researcher</description>
       <pubDate>Fri, 20 Jun 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://moonshotai.github.io/Kimi-Researcher/</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-researcher</guid>
     </item>
     <item>
       <title>Kimi-Dev</title>
-      <link>https://github.com/MoonshotAI/Kimi-Dev</link>
+      <link>https://www.kimi.com/en/blog/kimi-dev</link>
       <description>Kimi-Dev</description>
       <pubDate>Tue, 17 Jun 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Kimi-Dev</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-dev</guid>
     </item>
     <item>
       <title>Kimi-Audio</title>
-      <link>https://github.com/MoonshotAI/Kimi-Audio</link>
+      <link>https://www.kimi.com/en/blog/kimi-audio</link>
       <description>Kimi-Audio</description>
       <pubDate>Sat, 26 Apr 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Kimi-Audio</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-audio</guid>
     </item>
     <item>
       <title>Kimina-Prover Preview</title>
-      <link>https://github.com/MoonshotAI/Kimina-Prover-Preview</link>
+      <link>https://www.kimi.com/en/blog/kimina-prover-preview</link>
       <description>Kimina-Prover Preview</description>
       <pubDate>Tue, 15 Apr 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Kimina-Prover-Preview</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimina-prover-preview</guid>
     </item>
     <item>
       <title>Kimi-VL</title>
-      <link>https://github.com/MoonshotAI/Kimi-VL</link>
+      <link>https://www.kimi.com/en/blog/kimi-vl</link>
       <description>Kimi-VL</description>
       <pubDate>Thu, 10 Apr 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Kimi-VL</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-vl</guid>
     </item>
     <item>
       <title>Muon is Scalable for LLM Training</title>
-      <link>https://github.com/MoonshotAI/Moonlight</link>
+      <link>https://www.kimi.com/en/blog/moonlight</link>
       <description>Muon is Scalable for LLM Training</description>
       <pubDate>Sun, 23 Feb 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Moonlight</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/moonlight</guid>
     </item>
     <item>
       <title>MoBA: Mixture of Block Attention for Long-Context LLMs</title>
-      <link>https://github.com/MoonshotAI/MoBA</link>
+      <link>https://www.kimi.com/en/blog/moba</link>
       <description>MoBA: Mixture of Block Attention for Long-Context LLMs</description>
       <pubDate>Tue, 18 Feb 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/MoBA</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/moba</guid>
     </item>
     <item>
       <title>Kimi K1.5: Scaling Reinforcement Learning with LLMs</title>
-      <link>https://github.com/MoonshotAI/Kimi-k1.5</link>
+      <link>https://www.kimi.com/en/blog/kimi-k1-5</link>
       <description>Kimi K1.5: Scaling Reinforcement Learning with LLMs</description>
       <pubDate>Mon, 20 Jan 2025 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/MoonshotAI/Kimi-k1.5</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-k1-5</guid>
     </item>
     <item>
       <title>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</title>
-      <link>https://github.com/kvcache-ai/Mooncake/</link>
+      <link>https://www.kimi.com/en/blog/mooncake</link>
       <description>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</description>
       <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/kvcache-ai/Mooncake/</guid>
+      <guid isPermaLink="true">https://www.kimi.com/en/blog/mooncake</guid>
     </item>
   </channel>
 </rss>
