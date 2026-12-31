@@ -5,118 +5,83 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:52:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:51:41 GMT</lastBuildDate>
     <item>
-      <title>cursor/plugins [TypeScript] — 2,574 stars today</title>
-      <link>https://github.com/cursor/plugins</link>
-      <description>[TypeScript] Cursor plugin specification and official plugins (2,574 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/cursor/plugins</guid>
-    </item>
-    <item>
-      <title>0x0funky/agent-sprite-forge [Python] — 2,326 stars today</title>
+      <title>0x0funky/agent-sprite-forge [Python] — 1,251 stars today</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (2,326 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
+      <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (1,251 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
     </item>
     <item>
-      <title>mattpocock/skills [Shell] — 1,689 stars today</title>
+      <title>mattpocock/skills [Shell] — 1,482 stars today</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (1,689 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
+      <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (1,482 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
     </item>
     <item>
-      <title>OpenBMB/VoxCPM [Python] — 495 stars today</title>
-      <link>https://github.com/OpenBMB/VoxCPM</link>
-      <description>[Python] VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning (495 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/OpenBMB/VoxCPM</guid>
+      <title>KeygraphHQ/shannon [TypeScript] — 178 stars today</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <description>[TypeScript] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (178 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
     </item>
     <item>
-      <title>pbakaus/impeccable [Rust] — 1,065 stars today</title>
-      <link>https://github.com/pbakaus/impeccable</link>
-      <description>[Rust] The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (1,065 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/pbakaus/impeccable</guid>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon [Python] — 2,052 stars today</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>[Python] Autonomous Hacking Agent for Red Team (2,052 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
-    </item>
-    <item>
-      <title>infiniflow/ragflow [Go] — 635 stars today</title>
-      <link>https://github.com/infiniflow/ragflow</link>
-      <description>[Go] RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. (635 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/infiniflow/ragflow</guid>
-    </item>
-    <item>
-      <title>thisnick/agent-wechat [HTML] — 1,024 stars today</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <description>[HTML] Paused. Updates: thisnick.me/updates (1,024 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/thisnick/agent-wechat</guid>
-    </item>
-    <item>
-      <title>coreyhaines31/marketingskills [JavaScript] — 313 stars today</title>
-      <link>https://github.com/coreyhaines31/marketingskills</link>
-      <description>[JavaScript] Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. (313 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/coreyhaines31/marketingskills</guid>
-    </item>
-    <item>
-      <title>opendatalab/MinerU [Python] — 403 stars today</title>
+      <title>opendatalab/MinerU [Python] — 971 stars today</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (403 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
+      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (971 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
     </item>
     <item>
-      <title>firecrawl/firecrawl [TypeScript] — 515 stars today</title>
+      <title>soxoj/maigret [Python] — 134 stars today</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <description>[Python] 🕵️‍♂️ Collect a dossier on a person by username from 30K websites (134 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/soxoj/maigret</guid>
+    </item>
+    <item>
+      <title>firecrawl/firecrawl [TypeScript] — 1,192 stars today</title>
       <link>https://github.com/firecrawl/firecrawl</link>
-      <description>[TypeScript] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (515 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
+      <description>[TypeScript] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (1,192 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
     </item>
     <item>
-      <title>obra/superpowers [Shell] — 541 stars today</title>
-      <link>https://github.com/obra/superpowers</link>
-      <description>[Shell] An agentic skills framework &amp; software development methodology that works. (541 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
+      <title>shinyobjectz/raea [TypeScript] — 1,489 stars today</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. (1,489 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/shinyobjectz/raea</guid>
     </item>
     <item>
-      <title>physicsdolphin/nv-uefi-unlocker [Rust] — 1,170 stars today</title>
+      <title>hatchet-dev/hatchet [Go] — 22 stars today</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <description>[Go] 🪓 An orchestration engine for background tasks, AI agents, and durable workflows (22 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
+    </item>
+    <item>
+      <title>bytedance/deer-flow [Python] — 329 stars today</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <description>[Python] An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. (329 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
+    </item>
+    <item>
+      <title>physicsdolphin/nv-uefi-unlocker [Rust] — 1,777 stars today</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series. (1,170 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
+      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series. (1,777 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
     </item>
     <item>
-      <title>yushui2022/Moltskin-Browser [Python] — 520 stars today</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <description>[Python] Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP). (520 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/yushui2022/Moltskin-Browser</guid>
-    </item>
-    <item>
-      <title>NousResearch/hermes-agent [Python] — 776 stars today</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>[Python] The agent that grows with you (776 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
-    </item>
-    <item>
-      <title>togg53192-cmd/jailbreaks — 1,164 stars today</title>
-      <link>https://github.com/togg53192-cmd/jailbreaks</link>
-      <description>LIST OF ALL MY JAILBREAKS (1,164 stars today)</description>
-      <pubDate>Thu, 31 Dec 2026 03:52:05 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/togg53192-cmd/jailbreaks</guid>
+      <title>OpenBMB/MiniCPM-o [Python] — 208 stars today</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <description>[Python] See, listen, and speak while thinking and acting. (208 stars today)</description>
+      <pubDate>Thu, 31 Dec 2026 11:51:41 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
     </item>
   </channel>
 </rss>
