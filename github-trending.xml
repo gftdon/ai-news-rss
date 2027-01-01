@@ -5,82 +5,82 @@
     <link>https://github.com/trending?since=daily</link>
     <description>Daily trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:47:31 GMT</lastBuildDate>
     <item>
       <title>0x0funky/agent-sprite-forge [Python] — 1,260 stars today</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <description>[Python] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. (1,260 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
     </item>
     <item>
       <title>mattpocock/skills [Shell] — 1,489 stars today</title>
       <link>https://github.com/mattpocock/skills</link>
       <description>[Shell] Skills for Real Engineers. Straight from my .agents directory. (1,489 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
     </item>
     <item>
       <title>KeygraphHQ/shannon [TypeScript] — 207 stars today</title>
       <link>https://github.com/KeygraphHQ/shannon</link>
       <description>[TypeScript] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (207 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
     </item>
     <item>
       <title>opendatalab/MinerU [Python] — 968 stars today</title>
       <link>https://github.com/opendatalab/MinerU</link>
       <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (968 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
     </item>
     <item>
       <title>soxoj/maigret [Python] — 152 stars today</title>
       <link>https://github.com/soxoj/maigret</link>
       <description>[Python] 🕵️‍♂️ Collect a dossier on a person by username from 30K websites (152 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/soxoj/maigret</guid>
     </item>
     <item>
       <title>firecrawl/firecrawl [TypeScript] — 1,189 stars today</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <description>[TypeScript] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (1,189 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
     </item>
     <item>
       <title>shinyobjectz/raea [TypeScript] — 318 stars today</title>
       <link>https://github.com/shinyobjectz/raea</link>
       <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. (318 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/shinyobjectz/raea</guid>
     </item>
     <item>
       <title>hatchet-dev/hatchet [Go] — 35 stars today</title>
       <link>https://github.com/hatchet-dev/hatchet</link>
       <description>[Go] 🪓 An orchestration engine for background tasks, AI agents, and durable workflows (35 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
     </item>
     <item>
       <title>bytedance/deer-flow [Python] — 376 stars today</title>
       <link>https://github.com/bytedance/deer-flow</link>
       <description>[Python] An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. (376 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
     </item>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker [Rust] — 1,774 stars today</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series. (1,774 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
     </item>
     <item>
       <title>OpenBMB/MiniCPM-o [Python] — 213 stars today</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
       <description>[Python] See, listen, and speak while thinking and acting. (213 stars today)</description>
-      <pubDate>Fri, 01 Jan 2027 00:50:48 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:47:31 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
     </item>
   </channel>
