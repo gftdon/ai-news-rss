@@ -5,103 +5,103 @@
     <link>https://github.com/trending?since=weekly</link>
     <description>Weekly trending repositories on GitHub</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:21:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:50:09 GMT</lastBuildDate>
     <item>
-      <title>0x0funky/agent-sprite-forge [Python] — 8,531 stars this week</title>
+      <title>0x0funky/agent-sprite-forge [Python] — 9,273 stars this week</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>[Python] Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled. (8,531 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled. (9,273 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/0x0funky/agent-sprite-forge</guid>
     </item>
     <item>
-      <title>Thysrael/Horizon [Python] — 8,402 stars this week</title>
+      <title>Thysrael/Horizon [Python] — 7,767 stars this week</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>[Python] 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 (8,402 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 (7,767 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
     </item>
     <item>
-      <title>opendatalab/MinerU [Python] — 4,706 stars this week</title>
+      <title>opendatalab/MinerU [Python] — 5,320 stars this week</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (4,706 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. (5,320 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
     </item>
     <item>
-      <title>kalil0321/reverse-api-engineer [Python] — 7,424 stars this week</title>
+      <title>kalil0321/reverse-api-engineer [Python] — 7,012 stars this week</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>[Python] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. (7,424 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. (7,012 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon [Python] — 9,499 stars this week</title>
+      <title>BitterSecurity/Decepticon [Python] — 9,949 stars this week</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>[Python] Autonomous Hacking Agent for Red Team (9,499 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Autonomous Hacking Agent for Red Team (9,949 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/BitterSecurity/Decepticon</guid>
     </item>
     <item>
-      <title>Panniantong/Agent-Reach [Python] — 8,475 stars this week</title>
+      <title>Panniantong/Agent-Reach [Python] — 8,655 stars this week</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>[Python] Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (8,475 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (8,655 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Panniantong/Agent-Reach</guid>
     </item>
     <item>
-      <title>anhao/ai-pose-gallery-zh [TypeScript] — 2,643 stars this week</title>
+      <title>anhao/ai-pose-gallery-zh [TypeScript] — 2,851 stars this week</title>
       <link>https://github.com/anhao/ai-pose-gallery-zh</link>
-      <description>[TypeScript] Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย) (2,643 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[TypeScript] Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย) (2,851 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/anhao/ai-pose-gallery-zh</guid>
     </item>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill [Python] — 8,164 stars this week</title>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill [Python] — 6,816 stars this week</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>[Python] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (8,164 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (6,816 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
     </item>
     <item>
-      <title>shinyobjectz/raea [TypeScript] — 2,488 stars this week</title>
+      <title>shinyobjectz/raea [TypeScript] — 3,557 stars this week</title>
       <link>https://github.com/shinyobjectz/raea</link>
-      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. (2,488 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. (3,557 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/shinyobjectz/raea</guid>
     </item>
     <item>
-      <title>sergebulaev/linkedin-skills [Python] — 2,947 stars this week</title>
+      <title>sergebulaev/linkedin-skills [Python] — 3,072 stars this week</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>[Python] Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. (2,947 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. (3,072 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/sergebulaev/linkedin-skills</guid>
     </item>
     <item>
-      <title>OpenBMB/VoxCPM [Python] — 2,554 stars this week</title>
+      <title>OpenBMB/VoxCPM [Python] — 2,621 stars this week</title>
       <link>https://github.com/OpenBMB/VoxCPM</link>
-      <description>[Python] VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning (2,554 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning (2,621 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/OpenBMB/VoxCPM</guid>
     </item>
     <item>
-      <title>bytedance/deer-flow [Python] — 1,368 stars this week</title>
+      <title>bytedance/deer-flow [Python] — 1,784 stars this week</title>
       <link>https://github.com/bytedance/deer-flow</link>
-      <description>[Python] An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. (1,368 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>[Python] An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. (1,784 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
     </item>
     <item>
-      <title>Gamer92000/echo-dot-assist [C] — 1,532 stars this week</title>
+      <title>Gamer92000/echo-dot-assist [C] — 1,356 stars this week</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&apos;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. (1,532 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&apos;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. (1,356 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/Gamer92000/echo-dot-assist</guid>
     </item>
     <item>
-      <title>NVIDIA/warp [Python] — 1,529 stars this week</title>
+      <title>NVIDIA/warp [Python] — 1,550 stars this week</title>
       <link>https://github.com/NVIDIA/warp</link>
-      <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning. (1,529 stars this week)</description>
-      <pubDate>Fri, 01 Jan 2027 22:21:30 GMT</pubDate>
+      <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning. (1,550 stars this week)</description>
+      <pubDate>Sat, 02 Jan 2027 02:50:09 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/NVIDIA/warp</guid>
     </item>
   </channel>
